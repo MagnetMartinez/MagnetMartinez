@@ -1,16 +1,23 @@
-## Hi there 👋
+# Howdy, I'm MagnetMartinez 🪐
 
-<!--
-**MagnetMartinez/MagnetMartinez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught developer who enjoys board games
 
-Here are some ideas to get you started:
+> Hello, I'm a creative coder. Always learning something new. Enjoys writing Go. Polish & Italian speaker.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Toolbox:** `Ruby` · `Rust` · `Python & FastAPI` · `SQL & PostgreSQL` · `Python & Django` · `TypeScript & Node.js` · `OCaml`
+
+### Right now
+
+- 🔨 Building a data pipeline
+- 📚 Learning Zig and C
+
+### About me
+
+- 🔭 Currently building a Rust rewrite of something
+- 📍 Based in San Francisco United States
+- 🎯 Interested in Linux and type systems
+- 🌱 Learning Portuguese and Korean
+
+### Random fact
+
+- ⚡ I name my servers after Greek gods.
